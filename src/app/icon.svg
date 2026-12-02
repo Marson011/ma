@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="12" fill="#1c3f34"/>
+  <rect x="6" y="6" width="36" height="36" rx="9" fill="none" stroke="#e7d7bc" stroke-width="1.4"/>
+  <text x="24" y="31" text-anchor="middle" font-size="18" font-family="serif" fill="#f4ecdf">手</text>
+</svg>
